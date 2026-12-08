@@ -429,3 +429,5 @@ FodyWeavers.xsd
 04-no-flag-commands/modules/*/examples/README.md
 04-no-flag-commands/docs/
 04-no-flag-commands/main.snapshot.json
+__azurite_db_blob_extent__.json
+__azurite_db_blob__.json
